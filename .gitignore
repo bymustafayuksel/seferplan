@@ -1,0 +1,38 @@
+# Dependencies & builds
+node_modules/
+.next/
+.expo/
+.vercel/
+dist/
+web-build/
+*.tsbuildinfo
+
+# Secrets & local state
+.env
+.env.local
+.env.*.local
+!.env.example
+.local/
+
+# Logs, test artifacts & drafts
+*.log
+*.zip
+*.apk
+test-results/
+playwright-report/
+osrm/data/
+servisim-icon*.*
+servisim-logo*.*
+servisim-giris-*.png
+preview.png
+
+# Mobile native & signing
+.export-check*/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+.kotlin/
+.DS_Store

@@ -1,0 +1,16 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {today,estimate,validatePosition,requireRole,distanceMeters,type Position} from '../lib/domain.ts';
+const now=Date.parse('2026-10-23T05:00:00Z');
+const stop={id:'s',name:'S',latitude:40.735,longitude:31.604};
+const pos:Position={trip_id:'t',latitude:40.735,longitude:31.604,accuracy:10,speed:5,recorded_at:new Date(now).toISOString()};
+test('İstanbul günü UTC gece yarısından önce değişir',()=>{assert.equal(today(new Date('2026-10-22T21:01:00Z')),'2026-10-23');});
+test('aktif olmayan seferde GPS ve ETA görünmez',()=>assert.equal(estimate(pos,stop,false,now).kind,'unavailable'));
+test('45 saniye eski nokta yakınlık uyarısı üretmez',()=>assert.equal(estimate({...pos,recorded_at:new Date(now-46000).toISOString()},stop,true,now).kind,'stale'));
+test('düşük GPS doğruluğunda yaklaşma bildirilmez',()=>assert.equal(estimate({...pos,accuracy:200},stop,true,now).kind,'inaccurate'));
+test('250 m yakınında aktif ve taze nokta yaklaşmayı bildirir',()=>assert.equal(estimate(pos,stop,true,now).kind,'near'));
+test('duran uzaktaki araçta uydurma ETA yok',()=>assert.equal(estimate({...pos,latitude:40.75,speed:0},stop,true,now).kind,'waiting'));
+test('hareketli uzak araçta temel ETA',()=>{const e=estimate({...pos,latitude:40.75},stop,true,now);assert.equal(e.kind,'estimate');assert.ok('minutes' in e&&e.minutes!>0);});
+test('koordinat, NaN, eski zaman ve hız doğrulanır',()=>{validatePosition({...pos,type:'position'},now);for(const patch of [{latitude:91},{longitude:NaN},{speed:-1},{accuracy:-1},{recorded_at:new Date(now-31000).toISOString()}])assert.throws(()=>validatePosition({...pos,...patch,type:'position'},now));});
+test('çalışan şoför veya admin işlemi yapamaz',()=>{assert.throws(()=>requireRole({id:'e',full_name:'e',role:'employee'},'driver'));assert.throws(()=>requireRole({id:'d',full_name:'d',role:'driver'},'admin'));});
+test('aynı noktada mesafe sıfır',()=>assert.equal(distanceMeters(stop,stop),0));

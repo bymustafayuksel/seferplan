@@ -1,0 +1,24 @@
+{
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "environment": "development"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://qiaarzcfwngiidqghvtw.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_l8uwNurydmVPaaAwDOkl6Q_GwJsqAwa",
+        "EXPO_PUBLIC_PILOT_WEB_URL": "https://seferplan.vercel.app"
+      }
+    }
+  }
+}

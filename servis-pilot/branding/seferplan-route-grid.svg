@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SeferPlan kurumsal simgesi</title>
+  <desc id="desc">İki bağlantılı güzergâh, planlama ızgarasını çevreliyor.</desc>
+  <rect width="1024" height="1024" rx="232" fill="#252A30"/>
+  <path d="M751 254H435c-119 0-180 60-180 178v279" fill="none" stroke="#F5F2EB" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M769 398v221c0 111-61 171-180 171H275" fill="none" stroke="#F28A3B" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#F5F2EB">
+    <rect x="391" y="424" width="78" height="78" rx="17"/>
+    <rect x="507" y="424" width="78" height="78" rx="17"/>
+    <rect x="623" y="424" width="78" height="78" rx="17"/>
+    <rect x="391" y="540" width="78" height="78" rx="17"/>
+    <rect x="507" y="540" width="78" height="78" rx="17"/>
+    <rect x="623" y="540" width="78" height="78" rx="17"/>
+  </g>
+  <circle cx="577" cy="254" r="30" fill="#252A30"/>
+  <circle cx="446" cy="790" r="30" fill="#252A30"/>
+</svg>

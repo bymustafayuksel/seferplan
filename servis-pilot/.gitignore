@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.local/
+*.tsbuildinfo
+source-data/
+servisim-*.log
+test-results/
+playwright-report/
+osrm/data/
+
+.vercel
+.env*

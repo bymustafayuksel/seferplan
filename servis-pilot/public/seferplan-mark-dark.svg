@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SeferPlan koyu tema amblemi"><defs>
+    <clipPath id="cp-md"><path d="M 31.33 66.08 A 35 35 0 1 1 88.67 66.08 L 63.6 101.8 Q 60 107 56.4 101.8 Z"/></clipPath>
+    <mask id="mk-md" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120">
+      <rect x="0" y="0" width="120" height="120" fill="#FFFFFF"/>
+      <path d="M 106 30 L 94 30 C 35 27, 35 41, 60 47 C 85 53, 85 67, 26 64 L 14 64" fill="none" stroke="#000000" stroke-width="9.2" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <g >
+    <g clip-path="url(#cp-md)" mask="url(#mk-md)">
+      <path d="M 106 30 L 94 30 C 35 27, 35 41, 60 47 C 85 53, 85 67, 26 64 L 14 64 L 0 0 L 120 0 Z" fill="#F8FAFC"/>
+      <path d="M 106 30 L 94 30 C 35 27, 35 41, 60 47 C 85 53, 85 67, 26 64 L 14 64 L 0 120 L 120 120 Z" fill="#F59E0B"/>
+    </g>
+  </g></svg>

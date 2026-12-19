@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SeferPlan simgesi</title>
+  <desc id="desc">Mavi bir çemberin içinde yukarı yönelen, S biçimli servis yolu ve ok.</desc>
+  <defs>
+    <linearGradient id="ring" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#1269A6"/>
+      <stop offset=".52" stop-color="#169BC6"/>
+      <stop offset="1" stop-color="#2CCBC7"/>
+    </linearGradient>
+    <linearGradient id="road" x1=".1" y1="1" x2=".9" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0C4E83"/>
+      <stop offset="1" stop-color="#086594"/>
+    </linearGradient>
+    <radialGradient id="field" cx=".48" cy=".42" r=".7">
+      <stop offset="0" stop-color="#0E314A"/>
+      <stop offset="1" stop-color="#071C2D"/>
+    </radialGradient>
+    <clipPath id="inside"><circle cx="512" cy="512" r="378"/></clipPath>
+  </defs>
+  <circle cx="512" cy="512" r="422" fill="url(#field)" stroke="url(#ring)" stroke-width="62"/>
+  <g clip-path="url(#inside)">
+    <path d="M296 942C480 844 612 743 600 642c-11-91-176-98-211-172-48-101 118-166 337-212" fill="none" stroke="#10C9D8" stroke-width="194" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M296 942C480 844 612 743 600 642c-11-91-176-98-211-172-48-101 118-166 337-212" fill="none" stroke="url(#road)" stroke-width="164" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M296 942C480 844 612 743 600 642c-11-91-176-98-211-172-48-101 118-166 337-212" fill="none" stroke="#F5F6F3" stroke-width="15" stroke-dasharray="40 59" stroke-dashoffset="14" stroke-linecap="butt"/>
+  </g>
+  <path d="M670 234L793 242l-64 113-13-55-51-37Z" fill="#18D0D8"/>
+</svg>
