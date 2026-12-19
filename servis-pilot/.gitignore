@@ -9,6 +9,4 @@ servisim-*.log
 test-results/
 playwright-report/
 osrm/data/
-
 .vercel
-.env*

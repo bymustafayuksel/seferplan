@@ -4,9 +4,9 @@ SeferPlan'a katkı sağlamak istediğiniz için teşekkürler! Aşağıdaki adı
 
 ## 1. Geliştirme Ortamı
 
-- **Node.js:** 22 LTS veya 24 LTS
+- **Node.js:** 24 LTS (Web `package.json` gereksinimi)
 - **Paket Yöneticisi:** `npm` (kilit dosyalarını korumak için `npm ci` önerilir)
-- **Veritabanı:** İsteğe bağlı olarak ayrı bir geliştirme Supabase projesi (yerel demo için `NEXT_PUBLIC_PILOT_MODE=local` yeterlidir)
+- **Veritabanı:** İsteğe bağlı olarak ayrı bir geliştirme Supabase projesi (yerel demo için `NEXT_PUBLIC_PILOT_MODE=demo` yeterlidir)
 
 ```bash
 git clone https://github.com/bymustafayuksel/seferplan.git

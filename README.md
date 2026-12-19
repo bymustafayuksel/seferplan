@@ -2,7 +2,9 @@
 
 **SeferPlan**, fabrika ve okul servisleri için geliştirilmiş; **Web (İK / Yönetici / Çalışan / Veli)** ve **Mobil (Şoför / Hostes / Çalışan / İK)** uygulamalarından oluşan uçtan uca bir servis yönetim ve canlı GPS takip platformudur.
 
-[English README](./README.en.md) · [Canlı Demo](https://seferplan.vercel.app) · [Katkı Rehberi](./CONTRIBUTING.md) · [Güvenlik Politikası](./SECURITY.md) · [MIT Lisansı](./LICENSE)
+[English README](./README.en.md) · [Canlı Demo](https://seferplan.vercel.app) · [Changelog](./CHANGELOG.md) · [Katkı Rehberi](./CONTRIBUTING.md) · [Güvenlik Politikası](./SECURITY.md) · [MIT Lisansı](./LICENSE)
+
+[![CI](https://github.com/bymustafayuksel/seferplan/actions/workflows/ci.yml/badge.svg)](https://github.com/bymustafayuksel/seferplan/actions/workflows/ci.yml)
 
 ---
 

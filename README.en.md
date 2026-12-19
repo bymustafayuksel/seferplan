@@ -2,7 +2,9 @@
 
 **SeferPlan** is an end-to-end shuttle management and live GPS tracking platform built for **factory** and **school** transport operations. It combines a **Web app** (HR / Admin / Employee / Parent) and a **Mobile app** (Driver / Hostess / Employee / Admin) backed by **Supabase** (PostgreSQL + Auth + RLS).
 
-[Türkçe README](./README.md) · [Live Demo](https://seferplan.vercel.app) · [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md)
+[Türkçe README](./README.md) · [Live Demo](https://seferplan.vercel.app) · [Changelog](./CHANGELOG.md) · [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md)
+
+[![CI](https://github.com/bymustafayuksel/seferplan/actions/workflows/ci.yml/badge.svg)](https://github.com/bymustafayuksel/seferplan/actions/workflows/ci.yml)
 
 ---
 
