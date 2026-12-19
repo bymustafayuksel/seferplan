@@ -11,7 +11,9 @@
 ## Ekran Görüntüleri
 
 <p align="center">
-  <img src="./servis-pilot/branding/seferplan-lockup-light.png" alt="SeferPlan Logo" width="280" />
+  <img src="./servis-pilot/public/seferplan-mark-light.svg" alt="SeferPlan Logo" width="88" height="88" />
+  <br />
+  <strong>SeferPlan</strong>
 </p>
 
 | Giriş Ekranı (Açık Tema) | Giriş Ekranı (Koyu Tema) |

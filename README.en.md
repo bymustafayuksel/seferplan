@@ -11,7 +11,9 @@
 ## Screenshots
 
 <p align="center">
-  <img src="./servis-pilot/branding/seferplan-lockup-light.png" alt="SeferPlan Logo" width="280" />
+  <img src="./servis-pilot/public/seferplan-mark-light.svg" alt="SeferPlan Logo" width="88" height="88" />
+  <br />
+  <strong>SeferPlan</strong>
 </p>
 
 | Login (Light Theme) | Login (Dark Theme) |
