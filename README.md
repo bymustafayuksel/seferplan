@@ -2,6 +2,20 @@
 
 **SeferPlan**, fabrika ve okul servisleri için geliştirilmiş; **Web (İK / Yönetici / Çalışan / Veli)** ve **Mobil (Şoför / Hostes / Çalışan / İK)** uygulamalarından oluşan uçtan uca bir servis yönetim ve canlı GPS takip platformudur.
 
+[English README](./README.en.md) · [Canlı Demo](https://seferplan.vercel.app) · [Katkı Rehberi](./CONTRIBUTING.md) · [Güvenlik Politikası](./SECURITY.md) · [MIT Lisansı](./LICENSE)
+
+---
+
+## Ekran Görüntüleri
+
+<p align="center">
+  <img src="./servis-pilot/branding/seferplan-lockup-light.png" alt="SeferPlan Logo" width="280" />
+</p>
+
+| Giriş Ekranı (Açık Tema) | Giriş Ekranı (Koyu Tema) |
+| :---: | :---: |
+| ![SeferPlan Açık Tema](./docs/screenshots/web-login-light.png) | ![SeferPlan Koyu Tema](./docs/screenshots/web-login-dark.png) |
+
 ---
 
 ## Temel Özellikler
@@ -127,3 +141,11 @@ npx expo start       # Expo Go önizlemesi
 - Tablolarda **Row Level Security (RLS)** aktiftir; istemciler doğrudan tablo yazamaz, tüm işlemler yetki ve kurum izolasyonu denetleyen `SECURITY DEFINER` RPC'ler üzerinden yapılır.
 - Çalışanların telefon konumu alınmaz; yalnızca aktif seferdeki araç konumu işlenir ve sefer bitiminde son konum silinir.
 - Gerçek `SUPABASE_SECRET_KEY` ve `.env.local` dosyaları `.gitignore` ile korunur; mobil uygulamada gizli sunucu anahtarı kullanılmaz.
+- Güvenlik açıklarını sorumlu bir şekilde bildirmek için [SECURITY.md](./SECURITY.md) dosyasına bakın.
+
+## Katkıda Bulunma ve CI
+- Katkı süreci, dal (branch) ve doğrulama kuralları için [CONTRIBUTING.md](./CONTRIBUTING.md) dosyasına bakın.
+- `main` dalındaki her push ve PR için [GitHub Actions](./.github/workflows/ci.yml) otomatik olarak Web (`typecheck`, `test`, `build`) ve Mobil (`typecheck`, `test`, `lint`) kontrollerini çalıştırır.
+
+## Lisans
+Bu proje [MIT Lisansı](./LICENSE) altında lisanslanmıştır.
